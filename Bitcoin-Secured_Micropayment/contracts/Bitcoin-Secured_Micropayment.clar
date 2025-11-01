@@ -82,7 +82,6 @@
 )
 
 ;; Public Functions
-
 ;; Deposit STX to user balance
 (define-public (deposit-stx (amount uint))
     (let
