@@ -96,7 +96,6 @@
         (ok new-balance)
     )
 )
-
 ;; Deposit BTC collateral (simulated with STX for this example)
 (define-public (deposit-btc-collateral (amount uint))
     (let
@@ -111,7 +110,6 @@
         (ok new-collateral)
     )
 )
-
 ;; Create a new payment stream
 (define-public (create-stream 
     (recipient principal)
