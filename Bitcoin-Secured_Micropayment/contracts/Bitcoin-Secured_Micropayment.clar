@@ -299,7 +299,6 @@
         (ok amount)
     )
 )
-
 ;; Withdraw BTC collateral
 (define-public (withdraw-collateral (amount uint))
     (let
