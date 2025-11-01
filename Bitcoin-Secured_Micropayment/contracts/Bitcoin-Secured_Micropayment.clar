@@ -203,7 +203,6 @@
         (ok withdrawable-amount)
     )
 )
-
 ;; Cancel stream (if allowed)
 (define-public (cancel-stream (stream-id uint) (current-timestamp uint))
     (let
