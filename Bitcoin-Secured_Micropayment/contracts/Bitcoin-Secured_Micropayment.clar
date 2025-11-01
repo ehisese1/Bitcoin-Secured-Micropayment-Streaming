@@ -163,7 +163,6 @@
         (ok stream-id)
     )
 )
-
 ;; Withdraw from stream
 (define-public (withdraw-from-stream (stream-id uint) (current-timestamp uint))
     (let
