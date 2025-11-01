@@ -254,7 +254,6 @@
         (ok {withdrawn: withdrawable-amount, returned: remaining-amount})
     )
 )
-
 ;; Complete stream (after end time, releases collateral)
 (define-public (complete-stream (stream-id uint) (current-timestamp uint))
     (let
